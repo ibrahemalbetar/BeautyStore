@@ -53,9 +53,9 @@ fun ProductScreen(viewModel: MainViewModel) {
 
     Scaffold(
         topBar = {
-            SmallTopAppBar(
+            TopAppBar(
                 title = { Text("Beauty Store", color = Color.White) },
-                colors = TopAppBarDefaults.smallTopAppBarColors(containerColor = Purple700)
+                colors = TopAppBarDefaults.topAppBarColors(containerColor = Purple700)
             )
         },
         containerColor = AppBgColor
