@@ -127,6 +127,25 @@ First check the current form labels and instructions in Mercor Studio. They may 
 - **Your input files*:** Add one row for every file you will start from. In `Deliverables.zip`, name each one `input 1`, `input 2` and so on, matching the number and file type listed.
 - **Your final output files*:** Add one row for every finished file you will produce. In `Deliverables.zip`, name each one `final output 1`, `final output 2` and so on, matching the number and file type listed. Do not list Gradle build files as outputs unless they are modified.
 
+## Crucial Video Recording & Scripting Rules (QC & Reviewer Standards)
+
+When preparing or guiding a video recording script for Mercor Studio, strictly follow these core rules derived from reviewer feedback:
+
+1. **Spatial Click & Action Narration (Mandatory for Every Action):**
+   - For every click, double-click, selection, or button press, state **WHAT** is acted on **AND WHERE** it is on screen (e.g. *"In the left Project tool window, I double-click ProductsRepository.kt to open it in the editor"*, *"In the Android Studio autocomplete list, I double-click collectAsState"*).
+   - Never use vague narrations like "click here", "type this", or "resource dot success".
+
+2. **At Least 4 Explicit Expert Moments:**
+   - Include at least 4 distinct moments where technical trade-offs are weighed out loud.
+   - For each decision: state the alternatives considered, explain why the chosen approach was selected, and explain what a less experienced developer would miss or get wrong.
+
+3. **Justify Every Setting, Value, & Annotation:**
+   - Always state out loud **why** a specific value, timeout, annotation, or function was chosen (e.g. why `5000ms` for `WhileSubscribed`, why `OnConflictStrategy.REPLACE`, why `collectAsState()`).
+
+4. **Live Bug Demonstration & Investigation Workflow:**
+   - Start the recording by reproducing the issue live on camera (e.g. on the Android Emulator).
+   - Show investigation across source files before making changes, avoiding silent or un-narrated boilerplate typing.
+
 ## AI use and writing assistance
 
 Follow the current Dawn AI rules. If the user asks for help with Studio fields but shared guidance restricts AI to brainstorming, provide an outline, questions, or review of the user's own draft rather than paste-ready final text. If rules are unclear, ask the user to confirm them with Maven/reviewer.
